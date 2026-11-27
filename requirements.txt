@@ -1,4 +1,4 @@
+
 fastapi==0.115.0
 uvicorn==0.30.6
-numpy
-sentence-transformers==3.0.1
+numpy==2.1.3
